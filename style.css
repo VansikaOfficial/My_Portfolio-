@@ -49,27 +49,42 @@
   transition: background 0.6s ease, color 0.4s ease;
 }
 
-.theme-toggle {
-  position: fixed;
-  top: 25px;
-  right: 140px;
-  z-index: 10000;
 
+/* Logo + Toggle container */
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Logo text */
+.logo-text {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #00796b;
+}
+
+/* Theme toggle button */
+.theme-toggle {
   background: var(--accent-color);
   border: none;
-  padding: 10px 14px;
+  width: 34px;
+  height: 34px;
   border-radius: 50%;
   cursor: pointer;
 
-  font-size: 18px;
-  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
   transition: transform 0.3s ease;
 }
 
 .theme-toggle:hover {
   transform: scale(1.1);
 }
-
 
   /* Animated pastel waves */
   body::before, body::after {
@@ -320,5 +335,23 @@
   font-size: 0.95rem;
   line-height: 1.6;
 }
+
+@media (max-width: 768px) {
+  header {
+    padding: 12px 20px;
+  }
+
+  .logo-text {
+    font-size: 1.4rem;
+  }
+
+  .theme-toggle {
+    width: 30px;
+    height: 30px;
+    font-size: 14px;
+  }
+}
+
+
 
 
